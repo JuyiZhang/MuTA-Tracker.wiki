@@ -1,0 +1,10 @@
+Because Microsoft writes total shit in their documentation, and hololens debug system is basically garbage. Many efforts are taken to fix the bug. To record the effort, tsukoming microsoft, and ensure future smooth development, I will record my adversaries over here
+
+As an former Apple employee, I have to say that microsoft is developing their product not for everyone, but for some nerds like microsoft people. They even name the company by their own dk so who can complain more
+
+### Issue 3: No debugger log in Hololens
+Resolution: For most log I created a debugger in Unity project asset folder which could be suffice. If not, go to User Files\LocalAppData
+\yourAppName\TempState -> UnityPlayer.log where all the debug.log is located. However, as we all know that microsoft is developing its stupid product for nerd, expect the log to be verbose, lengthy and mostly useless ;)
+
+### Issue 3.1: Azure Spatial Anchor Manager unable to initiate
+Resolution: Add AR Session Origin and AR Anchor Manager to Mixed Reality Playspace (Again something that microsoft never mentioned to prevent you from developing successful hardware that compete with their own s**t
