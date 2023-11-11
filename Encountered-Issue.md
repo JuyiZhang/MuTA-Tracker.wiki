@@ -8,3 +8,6 @@ Resolution: For most log I created a debugger in Unity project asset folder whic
 
 ### Issue 3.1: Azure Spatial Anchor Manager unable to initiate
 Resolution: Add AR Session Origin and AR Anchor Manager to Mixed Reality Playspace (Again something that microsoft never mentioned to prevent you from developing successful hardware that compete with their own s**t
+
+### Issue 3.14: Azure Spatial Anchor crashes when creating anchor
+Resolution: Apparantly Microsoft is leaving some trick that prevent you from editing the code. What I have done is reimport the script and modify as less as possible (Stupid Microsoft!)
