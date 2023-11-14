@@ -13,4 +13,4 @@ Resolution: Add AR Session Origin and AR Anchor Manager to Mixed Reality Playspa
 Resolution: Apparantly Microsoft is leaving some trick that prevent you from editing the code. What I have done is reimport the script and modify as less as possible (Stupid Microsoft!)
 
 ### Issue 3.141: DllNotFoundException: Unable to load DLL 'WindowsMRXRSDK': The specified module could not be found.
-This is due to window's confusing and frustrating strategy of XR plug-in. Disable OpenXR plugin and enable WindowsMR plugin should solve the issue
+This is due to window's confusing and frustrating strategy of XR plug-in. Disable OpenXR plugin and enable WindowsMR plugin should solve the issue (Remember to switch back as we only need dll file and stupid microsoft also decided to use OpenXR in Spatial Anchor)
