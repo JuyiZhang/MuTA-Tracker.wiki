@@ -16,4 +16,6 @@ Resolution: Not exactly sure how issue happens but when I uses ASA 2.12.0 along 
 ### Issue 3.141: DllNotFoundException: Unable to load DLL 'WindowsMRXRSDK': The specified module could not be found.
 This is due to window's confusing and frustrating strategy of XR plug-in. Disable OpenXR plugin and enable WindowsMR plugin should solve the issue (Remember to switch back as we only need dll file and stupid microsoft also decided to use OpenXR in Spatial Anchor)
 
-### Issue 3.1415: Best way for logging
+### Issue 3.1415: After modifying the plugin by adding functions, error InvalidCastException: Specified cast is not valid is thrown
+Relax, this is not at all due to the invalid cast and is not related to any of the functions mentioned. Turned out that stupid microsoft designed it failure plugin as native, which means it will only refresh after you restart the unity project. So the solution is simple, just restart unity. But I will rant loudly on the incompetance and stupidity of microsoft to design their software this way. Definitely choose vision pro over hololens unless your life is tied to this big chunk of garbage
+
